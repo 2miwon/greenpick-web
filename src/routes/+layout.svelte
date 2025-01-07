@@ -1,6 +1,12 @@
 <script>
-	import '../app.css';
-	let { children } = $props();
+  import '../app.css';
+  import Sidebar from '../lib/components/sidebar.svelte';
+  let { children } = $props();
 </script>
 
-{@render children()}
+<div class="flex w-screen h-screen bg-background">
+  <Sidebar />
+  <div class="flex-1 ml-16">
+    {@render children()}
+  </div>
+</div>
