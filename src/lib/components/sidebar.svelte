@@ -26,7 +26,7 @@
             <a 
                 class="flex w-full h-full md:h-16 items-center justify-center md:y-2 md:py-4 hover:bg-primary200 rounded-lg"
                 class:bg-primary200={currentPath === item.url}
-                href={item.url}
+                href={currentPath === item.url ? null : item.url}
                 >
                 <svelte:component this={item.icon} class="w-6 h-6" />
             </a>

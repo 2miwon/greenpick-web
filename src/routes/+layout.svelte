@@ -4,9 +4,9 @@
   let { children } = $props();
 </script>
 
-<div class="flex w-screen h-screen bg-background">
+<div class="fixed w-screen h-screen bg-background overflow-hidden">
   <Sidebar />
-  <div class="flex-1 ml-16">
+  <div class="flex-1 md:ml-16">
     {@render children()}
   </div>
 </div>
